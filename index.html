@@ -77,10 +77,10 @@
   <a class="studio" href="https://lelelilo.com/?ref=lelelilo-hills" target="_blank" rel="noopener">lelelilo<span>.com</span></a>
 </div>
 <div id="edges"></div>
-<script type="module" src="mobile.js?v=d38df93"></script>
-<script type="module" src="sound.js?v=d38df93"></script>
+<script type="module" src="mobile.js?v=adb946c"></script>
+<script type="module" src="sound.js?v=adb946c"></script>
 <script type="module">
-  const BUILD = 'd38df93';
+  const BUILD = 'adb946c';
   window.__lelelilo_build = BUILD;
   const $ = id => document.getElementById(id);
   const show = id => { for (const s of ['loading', 'unsupported', 'failed']) $(s).classList.toggle('hidden', s !== id); };
@@ -152,7 +152,7 @@
         $('lelelilo').focus();
       }, { once: true });
       for (const f of ['ui.pak', 'truck.pak', 'denim.pak']) window.hillsBring(f, true).catch(() => {});
-      const [{ default: init }, wasm] = await Promise.all([import(`./pkg/hills.js?v=${BUILD}`), bring(`./pkg/hills_bg.wasm?v=${BUILD}`, 1188647)]);
+      const [{ default: init }, wasm] = await Promise.all([import(`./pkg/hills.js?v=${BUILD}`), bring(`./pkg/hills_bg.wasm?v=${BUILD}`, 1188751)]);
       await init({ module_or_path: new Response(wasm, { headers: { 'Content-Type': 'application/wasm' } }) });
     } catch (e) { fail(e); }
   })();
